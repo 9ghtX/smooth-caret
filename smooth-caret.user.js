@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Smooth Caret Hybrid Lite Editor
+// @name         Custom and Smooth Caret
 // @namespace    https://github.com/9ghtX/smooth-caret
 // @version      3.5.3
 // @description  Adds a smooth decorative caret overlay for standard text fields and rich text editors without interfering with native input behavior.

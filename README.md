@@ -1,4 +1,4 @@
-# Smooth Caret Hybrid Lite Editor
+# Custom and Smooth Caret
 
 A userscript that draws a configurable decorative caret overlay on top of the native caret for standard text inputs and lightweight rich text editors.
 
